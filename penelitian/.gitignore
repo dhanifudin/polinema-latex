@@ -1,0 +1,51 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.dvi
+*.ps
+*.bak
+*.idx
+*.ilg
+*.ind
+*.lol
+*.mw
+*.gz
+*.xdv
+*.xdy
+*.backup
+*-blx.bib
+*-SAVE-ERROR
+
+# Build directory & output
+build/
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+*~
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
